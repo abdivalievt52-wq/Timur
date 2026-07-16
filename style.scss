@@ -1,0 +1,167 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+$color--1red: #AE1332;
+$color--white: #FFFFFF;
+$color--pink: #F8766B;
+$color--yellow: #EDD251;
+$color--1green: #9DC262;
+$color--2green: #BFD663;
+$color--2red: #E93F29;
+$color--1Terracotta: #DB4F4B;
+$color--purple: #9B5366;
+$color--2Terracotta: #F47F4C;
+$color--3green: #98B37E;
+
+.fruits {
+    background-color: $color--1red;
+
+    &__title {
+        font-family: DM Sans;
+        font-weight: 500;
+        font-size: 40px;
+        line-height: 44px;
+        text-align: center;
+        text-transform: uppercase;
+        color: $color--white;
+    }
+
+    &__text {
+        font-family: DM Sans;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 18px;
+        color: $color--white ;
+        width: 547px;
+        text-align: center;
+        margin-top: 14px;
+    }
+
+    &__box {
+        width: 100%;
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+        margin-top: 44px;
+
+        &__card {
+            width: 389px;
+            height: 465px;
+            border-radius: 20px;
+            background-color: rgb(14, 13, 13);
+            padding: 64px 24px 24px 24px;
+            margin-bottom: 24px;
+
+
+            &__title {
+                font-family: DM Sans;
+                font-weight: 700;
+                font-size: 32px;
+                line-height: 38px;
+                color: $color--white;
+
+
+            }
+
+
+            &__text {
+                font-family: DM Sans;
+                font-weight: 400;
+                font-size: 18px;
+                leading-trim: NONE;
+                line-height: 24px;
+                letter-spacing: -2%;
+                vertical-align: middle;
+                color: $color--white;
+                margin-top: 7px;
+
+            }
+
+            &__icon {
+                width: 295px;
+                height: 252px;
+            }
+
+
+
+            &__price {
+                width: 136px;
+                height: 48px;
+                background-color: $color--white ;
+                border-radius: 21px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                font-family: DM Sans;
+                font-weight: 500;
+                font-style: Medium;
+                font-size: 18px;
+                leading-trim: NONE;
+                line-height: 24px;
+                letter-spacing: -4%;
+                vertical-align: middle;
+                color: $color--1red;
+
+            }
+
+            &--one {
+                background-color: $color--pink ;
+
+            }
+
+            &--two {
+                background-color: $color--yellow;
+
+            }
+
+            &--three {
+                background-color: $color--1green ;
+
+            }
+
+            &--four {
+
+                background-color: $color--2green;
+            }
+
+            &--five {
+                background-color: $color--2red;
+
+            }
+
+            &--six {
+                background-color: $color--1Terracotta ;
+
+            }
+
+            &--seven {
+                background-color: $color--purple;
+
+            }
+
+            &--eight {
+                background-color: $color--2Terracotta;
+
+            }
+            &--nine{
+                background: $color--3green;
+            }
+        }
+
+
+    }
+
+}
+
+
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
